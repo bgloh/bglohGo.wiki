@@ -3,7 +3,7 @@
 Esp8266 was flashed with Arduino `StandardFirmataWiFi`.
 code : [esp8266.go](https://github.com/bgloh/Golang/blob/master/esp8266/esp8266.go)
 
-**code explanation ** <br>
+**code explanation** <br>
 * Connect to wifi TCP server on esp8266
 ```go
 firmataAdaptor := firmata.NewTCPAdaptor("192.168.1.188:3030")
